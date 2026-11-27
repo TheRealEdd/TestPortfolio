@@ -75,6 +75,6 @@ content:
           - name: image
             label: Background Image
             type: image
-            required: true
+            required: false
             options:
               media: originals
